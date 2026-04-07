@@ -1,0 +1,82 @@
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #2e1065, #4c1d95, #6d28d9);
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* Chat box container */
+.chat-container {
+    width: 360px;
+    background: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(10px);
+    padding: 20px;
+    border-radius: 20px;
+    box-shadow: 0 8px 30px rgba(0,0,0,0.3);
+    text-align: center;
+}
+
+/* Title */
+.chat-container h2 {
+    margin-bottom: 10px;
+    color: #e9d5ff;
+}
+
+/* Chat messages */
+#chat-box {
+    height: 300px;
+    overflow-y: auto;
+    margin-bottom: 10px;
+    padding: 10px;
+    border-radius: 10px;
+    background: rgba(0,0,0,0.2);
+}
+
+/* User message */
+.user {
+    text-align: right;
+    margin: 5px 0;
+    color: #c4b5fd;
+}
+
+/* Bot message */
+.bot {
+    text-align: left;
+    margin: 5px 0;
+    color: #ddd6fe;
+}
+
+/* Input area */
+.input-area {
+    display: flex;
+    gap: 5px;
+}
+
+/* Input box */
+input {
+    flex: 1;
+    padding: 10px;
+    border-radius: 10px;
+    border: none;
+    outline: none;
+}
+
+/* Button */
+button {
+    padding: 10px;
+    background: #7c3aed;
+    border: none;
+    color: white;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+/* Button hover */
+button:hover {
+    background: #5b21b6;
+    transform: scale(1.05);
+}
